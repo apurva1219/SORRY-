@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I'm Sorry ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bg-music" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<div class="hearts"></div>
+
+<div class="container">
+    <h1>I'm So Sorry 💔</h1>
+
+    <p class="message">
+        I never meant to hurt you. You are my everything.
+        Please forgive me? ❤️
+    </p>
+
+    <div class="buttons" id="button-section">
+        <button id="yes-btn">Yes ❤️</button>
+        <button id="no-btn">No 😒</button>
+    </div>
+
+    <div id="surprise" class="hidden">
+        <h2>Yayyy 🥰</h2>
+        <p class="final-msg">
+            Thank you for forgiving me.
+            I promise to always protect your smile ❤️✨
+        </p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
